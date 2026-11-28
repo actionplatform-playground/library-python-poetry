@@ -1,0 +1,25 @@
+[project]
+name = "library-python-poetry"
+type = "library"
+stack = "python"
+template = "poetry"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/library-python-poetry"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[[deploy.targets]]
+name = "pypi"
+kind = "pypi"
+run_by = "github_actions"
+workflow = "publish.yml"
+package = "library-python-poetry"
+
+[gitflow.protection]
+enforce = true

@@ -1,0 +1,49 @@
+[project]
+name = "library-python-poetry"
+version = "0.0.0"
+authors = []
+description = ""
+readme = "README.md"
+requires-python = ">=3.12"
+keywords = ["sdk", "api-client"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/actionplatform-playground/library-python-poetry"
+Issues = "https://github.com/actionplatform-playground/library-python-poetry/issues"
+
+[tool.poetry]
+name = "library-python-poetry"
+version = "0.0.0"
+description = ""
+authors = []
+readme = "README.md"
+package-mode = true
+packages = [{ include = "library_python_poetry" }]
+
+[tool.poetry.dependencies]
+python = ">=3.12"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+pytest-cov = "^6.0.0"
+
+[tool.poetry.group.code-quality.dependencies]
+ruff = "^0.16.0"
+mypy = "^1.13.0"
+
+[tool.ruff]
+extend = ".code_quality/ruff.toml"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
