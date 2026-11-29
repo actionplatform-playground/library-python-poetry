@@ -31,7 +31,7 @@ packages = [{ include = "library_python_poetry" }]
 python = ">=3.12"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.3.0"
+pytest = "^9.0.3"
 pytest-cov = "^6.0.0"
 
 [tool.poetry.group.code-quality.dependencies]
